@@ -1,0 +1,18 @@
+
+*{box-sizing:border-box}body{margin:0;font-family:'Courier New',monospace;background:#efe6d0;color:#2d2a24}
+header{display:flex;gap:16px;align-items:center;padding:20px 28px;background:#fbf6e9;border-bottom:4px solid #a33b2e}
+header svg{width:58px;height:58px}h1{margin:0;font-size:29px;letter-spacing:1px}.tag{color:#a33b2e;letter-spacing:3px;font-size:11px;text-transform:uppercase;font-weight:700}
+main{max-width:1180px;margin:auto;padding:24px;display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.card{background:#fbf6e9;border:1px solid #cbbfa3;padding:20px;box-shadow:5px 5px 0 #d8c9a8}
+textarea,input{width:100%;padding:11px;border:1px solid #a99a7c;background:white;font:inherit}
+textarea{min-height:170px}button{background:#a33b2e;color:white;border:0;padding:11px 16px;cursor:pointer;font:inherit;font-weight:700;margin:4px 4px 4px 0}
+button.alt{background:white;color:#a33b2e;border:1px solid #a33b2e}
+.note{background:#fff0d6;border:1px dashed #a33b2e;padding:11px}
+.err{color:#a33b2e;min-height:20px;font-weight:700}.ok{color:#1f5c46;font-weight:700}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{border:1px solid #cbbfa3;padding:7px;text-align:left}th{background:#efe6d0}
+.letter{background:white;border:1px solid #cbbfa3;padding:24px;white-space:pre-wrap;min-height:260px;line-height:1.65;position:relative}
+.stamp{position:absolute;top:14px;right:14px;border:2px solid #a33b2e;color:#a33b2e;padding:5px 8px;transform:rotate(6deg);font-size:11px;font-weight:700}
+.empty{text-align:center;color:#777;padding:36px;border:1px dashed #aaa;background:white}
+.chip{display:inline-block;background:#efe6d0;border:1px solid #a99a7c;padding:2px 8px;margin:2px;cursor:pointer}
+footer{text-align:center;padding:22px}
+@media(max-width:850px){main{grid-template-columns:1fr}}

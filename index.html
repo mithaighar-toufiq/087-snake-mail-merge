@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>#087 Snake Mail Merge — Intermediate</title>
+<link rel="stylesheet" href="style.css"></head><body>
+<header>
+<svg viewBox="0 0 64 64" aria-hidden="true"><rect x="5" y="14" width="54" height="38" fill="#fbf6e9" stroke="#a33b2e" stroke-width="4"/><path d="M7 17 32 37 57 17" fill="none" stroke="#2d2a24" stroke-width="4"/><path d="M18 58 q8-8 16 0 q8 8 16 0" fill="none" stroke="#1f5c46" stroke-width="5" stroke-linecap="round"/><circle cx="52" cy="56" r="4" fill="#1f5c46"/></svg>
+<div><div class="tag">#087 · Intermediate · TOUSI Project</div><h1>Snake Mail Merge</h1><div>One template, many personalised letters — generated locally.</div></div>
+</header>
+<main>
+<section class="card"><h2>1 · Letter template</h2>
+<p class="note"><strong>Local only:</strong> letters are generated in this browser. Nothing is emailed or uploaded. Use placeholders like <b>{name}</b> — click a detected field to insert it.</p>
+<div id="chips"></div>
+<textarea id="template">Dear {name},
+
+You are invited to {event} on {date} at {venue}.
+
+Your seat code is {seat}. Please bring this letter with you.
+
+Warm regards,
+{host}</textarea>
+<div class="err" id="tErr"></div>
+<h2>2 · Recipients (CSV paste)</h2>
+<p>First row = field names. One recipient per row. Quoted values with commas are supported.</p>
+<textarea id="csv">name,event,date,venue,seat,host
+Sample Person One,TOUSI Demo Day,20 Dec 2026,Community Hall,A-01,Team TOUSI
+Sample Person Two,TOUSI Demo Day,20 Dec 2026,Community Hall,A-02,Team TOUSI</textarea>
+<div class="err" id="cErr"></div>
+<button id="generate">Generate merged letters</button>
+<button class="alt" id="sampleBtn">Restore sample data</button>
+<button class="alt" id="clearBtn">Clear saved draft</button>
+<p id="status" role="status"></p>
+<h3>Parsed recipients</h3><div id="tableWrap"><div class="empty">Not parsed yet — press Generate.</div></div>
+</section>
+<section class="card"><h2>3 · Preview &amp; download</h2>
+<div id="previewWrap"><div class="empty">No letters yet. Generate from a template and recipient list to preview them here.</div></div>
+<div style="margin-top:14px">
+<button class="alt" id="prevBtn"><svg width="12" height="11" viewBox="0 0 14 12" aria-hidden="true" style="vertical-align:-1px"><path d="M13 6H2M6 1.5L1.5 6 6 10.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Previous</button><span id="pos"></span><button class="alt" id="nextBtn">Next <svg width="12" height="11" viewBox="0 0 14 12" aria-hidden="true" style="vertical-align:-1px"><path d="M1 6h11M8 1.5L12.5 6 8 10.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+</div>
+<button id="dlOne">Download this letter (.txt)</button>
+<button id="dlAll">Download all letters (.txt)</button>
+<button class="alt" id="copyBtn">Copy this letter</button>
+<p class="note">Sample recipients are labelled “Sample Person”. Replace them with your own list — it stays in localStorage on this device only.</p>
+</section>
+</main>
+<footer>Built by MITHAIGHAR TOUFIQ</footer>
+<script src="script.js"></script></body></html>
